@@ -25,7 +25,7 @@ In order to support higher-level UI elements (e.g. sliding sidenav) and other Ma
 
 ## Product Gallery
 
-To encourage wider adoption of MUI and to give developers some design inspiration we would like to provide a gallery of sites and apps that are using MUI in production.
+To encourage wider adoption of MUI and to give developers some design inspiration we would like to provide a gallery of sites and apps that use MUI in production.
 
 ## Closing Thoughts
 
