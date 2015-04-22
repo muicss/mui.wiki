@@ -15,7 +15,7 @@ One of our most important goals as we move towards version 1.0 is to provide sup
 * [ ] Android
 * [ ] WebComponents
 
-Another goal for version 1.0 is add support for IE8+ to the Web library. Currently MUI uses CSS animations to detect post-pageload DOM additions which aren’t available in IE8 and IE9. We would like to support IE8 and IE9 by providing access to a lower level API that developers can use to attach JavaScript handlers to new elements.
+Another goal for version 1.0 is to add support for IE8+ to the CSS/JS library. Currently MUI uses CSS animations to detect post-pageload DOM additions which aren’t available in IE8 and IE9. We would like to support IE8 and IE9 by providing access to a lower level API that developers can use to attach JavaScript handlers to new elements.
 
 * [ ] Support for IE8+
 
