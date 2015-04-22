@@ -10,14 +10,32 @@ The following are our areas of focus as we move towards version 1.0.
 
 One of our most important goals as we move towards version 1.0 is to provide support across all major platforms and technologies (Web, Email, React, iOS, Android, WebComponents). We already have support for Web and Email, and we’re actively looking for developers who can help us with React, iOS, Android and WebComponents.
 
+[ ] ReactJS
+[ ] iOS
+[ ] Android
+[ ] WebComponents
+
 Another goal for version 1.0 is add support for IE8+ to the Web library. Currently MUI uses CSS animations to detect post-pageload DOM additions which aren’t available in IE8 and IE9. We would like to support IE8 and IE9 by providing access to a lower level API that developers can use to attach JavaScript handlers to new elements.
+
+[ ] Support for IE8+
 
 ## Unit Test Coverage
 
 We would like to expand our end-to-end coverage so that MUI UI elements are well tested in the browser. Currently we’re using Mocha for unit tests but there may be better options for unit testing.
 
+[ ] Test dropdown.js
+[ ] Test forms.js
+[ ] Test overlay.js
+[ ] Test ripple.js
+[ ] Test tabs.js
+
 ## Design Tools
 Many developers and designers use design tools such as Sketch, Illustrator, Photoshop and Omnigraffle to help them in the development process. We would like to provide component libraries for the most popular design tools.
+
+[x] Sketch
+[ ] Illustrator
+[ ] Photoshop
+[ ] Omnigraffle 
 
 ## Recipes and plugins
 
