@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Our goal with MUI is to create a lightweight framework for sites that follow Google’s Material Design guidelines. Since Material Design is an evolving standard, we’ve chosen to focus our energy on a set of core Material Design elements that have wide adoption and have reached some level of design stability. We’re striving to create a framework that’s as beautiful on the outside as it is well organized and fun to use on the inside.
+Our goal with MUI is to create a lightweight framework for sites that follow Google’s Material Design guidelines. Since Material Design is an evolving standard we’ve chosen to focus our energy on a set of core Material Design elements that have wide adoption and have reached some level of design stability. We’re striving to create a framework that’s as beautiful on the outside as it is well organized and fun to use on the inside.
 
 The following are our areas of focus as we move towards version 1.0.
 
