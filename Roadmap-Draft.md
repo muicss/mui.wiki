@@ -26,24 +26,6 @@ We would like to support a set of core Material Design elements that have wide a
 * [ ] &lt;select&gt; box
 * [ ] Form validation messages
 
-## Unit Test Coverage
-
-We would like to expand our end-to-end coverage so that MUI UI elements are well tested in the browser. Currently we’re using Mocha for unit tests but there may be better options for unit testing.
-
-* [ ] Test dropdown.js
-* [ ] Test forms.js
-* [ ] Test overlay.js
-* [ ] Test ripple.js
-* [ ] Test tabs.js
-
-## Design Tools
-Many developers and designers use design tools such as Sketch, Illustrator, Photoshop and Omnigraffle to help them in the development process. We would like to provide component libraries for the most popular design tools.
-
-* [x] Sketch
-* [ ] Illustrator
-* [ ] Photoshop
-* [ ] Omnigraffle 
-
 ## Recipes and plugins
 
 In order to support higher-level UI elements (e.g. sliding sidenav) and other Material Design features (e.g. animated checkboxes) we would like to provide a plugin architecture and recipe gallery that developers can use to copy-paste code into their projects. Our model for how this could be done is Flask’s plugin architecture and code recipe site.
@@ -56,6 +38,24 @@ The following Material Design components should be included in the recipe galler
 * [ ] Animated checkboxes and radio buttons
 * [ ] Datepicker
 * [ ] Sliding sidenav
+
+## Unit Test Coverage
+
+We would like to expand our end-to-end coverage so that MUI UI elements are well tested in the browser. Currently we’re using Mocha for unit tests but there may be better options for unit testing.
+
+* [ ] Test dropdown.js
+* [ ] Test forms.js
+* [ ] Test overlay.js
+* [ ] Test ripple.js
+* [ ] Test tabs.js
+
+## Design Tools
+Many developers and designers use tools such as Sketch, Illustrator, Photoshop and Omnigraffle to help them in the design process. We would like to provide component libraries for the most popular design tools:
+
+* [x] Sketch
+* [ ] Illustrator
+* [ ] Photoshop
+* [ ] Omnigraffle 
 
 ## Closing Thoughts
 
