@@ -19,6 +19,13 @@ Another goal for version 1.0 is to add support for IE8+ to the CSS/JS library. C
 
 * [ ] Support for IE8+
 
+## Core Features
+
+We would like to support a set of core Material Design elements that have wide adoption and have reached some level of design stability. The following features still need to be implemented in MUI:
+
+* [ ] <select> box
+* [ ] Form validation messages
+
 ## Unit Test Coverage
 
 We would like to expand our end-to-end coverage so that MUI UI elements are well tested in the browser. Currently we’re using Mocha for unit tests but there may be better options for unit testing.
@@ -43,6 +50,12 @@ In order to support higher-level UI elements (e.g. sliding sidenav) and other Ma
 
 * [ ] Plugin API
 * [ ] Add recipe gallery to muicss.com
+
+The following Material Design components should be included in the recipe gallery:
+
+* [ ] Animated checkboxes and radio buttons
+* [ ] Datepicker
+* [ ] Sliding sidenav
 
 ## Product Gallery
 
