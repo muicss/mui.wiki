@@ -28,7 +28,7 @@ We would like to support a set of core Material Design elements that have wide a
 
 ## Recipes and plugins
 
-In order to support higher-level UI elements (e.g. sliding sidenav) and other Material Design features (e.g. animated checkboxes) we would like to provide a plugin architecture and recipe gallery that developers can use to copy-paste code into their projects. Our model for how this could be done is Flask’s plugin architecture and code recipe site.
+In order to support higher-level UI elements and other non-core Material Design features we would like to provide a plugin architecture and recipe gallery that developers can use to copy-paste code into their projects. Our model for how this could be done is Flask’s plugin architecture and code recipe site.
 
 * [ ] Plugin API
 * [ ] Add recipe gallery to muicss.com
