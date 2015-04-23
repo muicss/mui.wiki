@@ -23,7 +23,7 @@ Another goal for version 1.0 is to add support for IE8+ to the CSS/JS library. C
 
 We would like to support a set of core Material Design elements that have wide adoption and have reached some level of design stability. The following features still need to be implemented in MUI:
 
-* [ ] <select> box
+* [ ] &lt;select&gt; box
 * [ ] Form validation messages
 
 ## Unit Test Coverage
