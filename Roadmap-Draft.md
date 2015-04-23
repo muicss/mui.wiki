@@ -57,12 +57,6 @@ The following Material Design components should be included in the recipe galler
 * [ ] Datepicker
 * [ ] Sliding sidenav
 
-## Product Gallery
-
-To encourage wider adoption of MUI and to give developers some design inspiration we would like to provide a gallery of sites and apps that use MUI in production.
-
-* [ ] Add product gallery to muicss.com
-
 ## Closing Thoughts
 
 We believe that the current generation of CSS frameworks can be *broadly* placed into one of four categories based on their design influence and feature list:
