@@ -38,6 +38,11 @@ The following Material Design components should be included in the recipe galler
 * [ ] Animated checkboxes and radio buttons
 * [ ] Datepicker
 * [ ] Sliding sidenav
+* [ ] Modal dialog
+* [ ] Cards
+* [ ] Sliders
+* [ ] Tooltips
+* [ ] Snackbars & toasts
 
 ## Unit Test Coverage
 
