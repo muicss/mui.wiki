@@ -1,10 +1,10 @@
-`/* GLOBAL */`
-`html,body {`
-    `background-color: #eee;`
-    `font-family: 'Helvetica Neue', 'Helvetica', 'arial', sans-serif;`
-    `-webkit-font-smoothing: antialiased;`
-    `-webkit-text-size-adjust: 100%;`
-`}`
+`/* GLOBAL */
+html,body {
+    background-color: #eee;
+    font-family: 'Helvetica Neue', 'Helvetica', 'arial', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -webkit-text-size-adjust: 100%;
+}`
 
 `.container {`
     `width: 90%;`
